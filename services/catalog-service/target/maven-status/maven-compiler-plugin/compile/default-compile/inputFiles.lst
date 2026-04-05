@@ -1,0 +1,10 @@
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/CatalogServiceApplication.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/adapters/in/web/ListingController.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/adapters/out/ai/HeuristicPricingAdvisor.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/adapters/out/persistence/InMemoryListingRepository.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/application/CreateListingUseCase.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/domain/Category.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/domain/Listing.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/domain/ListingStatus.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/ports/ListingRepository.java
+/Users/dhirajkumar/Desktop/Personal/AI/usedgoods-platform/services/catalog-service/src/main/java/com/usedgoods/catalog/ports/PricingAdvisor.java

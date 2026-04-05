@@ -1,0 +1,12 @@
+com/usedgoods/catalog/adapters/out/ai/HeuristicPricingAdvisor$1.class
+com/usedgoods/catalog/adapters/out/ai/HeuristicPricingAdvisor.class
+com/usedgoods/catalog/application/CreateListingUseCase.class
+com/usedgoods/catalog/ports/ListingRepository.class
+com/usedgoods/catalog/domain/Category.class
+com/usedgoods/catalog/domain/Listing.class
+com/usedgoods/catalog/adapters/in/web/ListingController.class
+com/usedgoods/catalog/adapters/out/persistence/InMemoryListingRepository.class
+com/usedgoods/catalog/ports/PricingAdvisor.class
+com/usedgoods/catalog/adapters/in/web/ListingController$CreateListingRequest.class
+com/usedgoods/catalog/domain/ListingStatus.class
+com/usedgoods/catalog/CatalogServiceApplication.class
